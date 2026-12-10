@@ -6,6 +6,6 @@
   document.addEventListener('DOMContentLoaded', function () {
     if (!document.querySelector('span.ids[data-ids]')) return;
     function load(src, done) { var s = document.createElement('script'); s.src = src; s.onload = done; document.head.appendChild(s); }
-    load('https://qatt.org/js/kage-engine.min.js', function () { load('/pages/ids.js', function () { window.IdsGlyphs.run(); }); });
+    load('/chunom/js/kage-engine.min.js', function () { load('/pages/ids.js', function () { window.IdsGlyphs.run(); }); });
   });
 })();
